@@ -15,6 +15,8 @@
 
 The Spotted Ape (Pty) Ltd is an independent strategic decision and behavioural design practice in Cape Town, South Africa.
 
+Use the terms in [GLOSSARY.md](GLOSSARY.md) for copy, data and naming; avoid the words it lists under Avoid.
+
 Preserve the current website's positioning, capabilities, services and strategic narrative:
 
 - Strategic Decision Design: examine alternatives, assumptions and trade-offs.

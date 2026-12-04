@@ -77,9 +77,9 @@ document.querySelectorAll<HTMLFormElement>('[data-inquiry-form]').forEach((form)
       href = '/courses' + (moduleSelect.value ? '?module=' + moduleSelect.value + '#syllabus' : '');
     returnLink.href = href;
     returnLink.textContent = isProgramme
-      ? 'Back to the programme'
+      ? 'Back to the masterclass'
       : isCourse
-        ? 'Back to the learning case'
+        ? 'Back to the Solar course'
         : 'Back to the offering';
   }
 
@@ -117,7 +117,7 @@ document.querySelectorAll<HTMLFormElement>('[data-inquiry-form]').forEach((form)
     if (!(event instanceof CustomEvent)) return;
     const number = String(event.detail?.moduleNumber ?? '').padStart(2, '0');
     if (!/^0[1-6]$/.test(number)) return;
-    engagement.value = 'Strategy Course (DLA)';
+    engagement.value = enquiryInterests.find((item) => item.id === 'course')!.value;
     moduleSelect.value = number;
     updateContext();
   });
@@ -147,8 +147,8 @@ document.querySelectorAll<HTMLFormElement>('[data-inquiry-form]').forEach((form)
       payload.roleOrganization ? 'Role & organisation: ' + payload.roleOrganization : '',
       payload.teamSize ? 'Team size: ' + payload.teamSize : '',
       'Area: ' + payload.engagement,
-      payload.programme ? 'Programme: ' + payload.programme : '',
-      payload.programmeDay ? 'Working day: ' + selectedDay().textContent : '',
+      payload.programme ? 'Masterclass: ' + payload.programme : '',
+      payload.programmeDay ? 'Masterclass day: ' + selectedDay().textContent : '',
       payload.courseModule ? 'Course module: ' + selectedModule().textContent : '',
       payload.attendance ? 'Enquiring for: ' + payload.attendance : '',
       'Origin: ' + origin,

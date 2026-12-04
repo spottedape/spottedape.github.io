@@ -1,23 +1,22 @@
 ---
 import Arrow from './Arrow.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
-import { enquiryInterests, courseModuleNames } from '../lib/contact';
+import { enquiryInterests, courseModuleNames, type EnquiryInterest } from '../lib/contact';
 import { masterclassDays, masterclassTitle } from '../data/executive-masterclass';
 interface Props {
-  defaultEngagement?: string;
+  defaultInterest?: EnquiryInterest;
   standalone?: boolean;
   heading?: string;
   lead?: string;
 }
 const {
-  defaultEngagement = '',
+  defaultInterest = '',
   standalone = false,
   heading = 'What needs deciding?',
   lead = 'Bring the alternatives, the assumptions and the difficult questions.',
 } = Astro.props;
 const Heading = standalone ? 'h1' : 'h2';
 const ConfirmationHeading = standalone ? 'h2' : 'h3';
-const defaultInterest = enquiryInterests.find(item => item.value === defaultEngagement)?.id ?? '';
 const web3FormsKey = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
 const inquiryEndpoint = import.meta.env.PUBLIC_INQUIRY_ENDPOINT ?? '';
 ---
@@ -55,20 +54,20 @@ const inquiryEndpoint = import.meta.env.PUBLIC_INQUIRY_ENDPOINT ?? '';
           <label for="inquiry-engagement">Area of interest <span>(optional)</span></label>
           <select class="inquiry-field" id="inquiry-engagement" name="engagement">
             <option value="">I’m not sure yet</option>
-            {enquiryInterests.map(item => <option value={item.value} selected={item.value === defaultEngagement}>{item.label}</option>)}
+            {enquiryInterests.map(item => <option value={item.value} selected={item.id === defaultInterest}>{item.label}</option>)}
           </select>
         </div>
         <div class="form-wide" data-programme-day-field>
-          <label for="inquiry-day">Working day <span>(optional)</span></label>
+          <label for="inquiry-day">Masterclass day <span>(optional)</span></label>
           <select class="inquiry-field" id="inquiry-day" name="programmeDay" data-programme-day>
-            <option value="">The complete programme / Not sure yet</option>
+            <option value="">The whole masterclass / Not sure yet</option>
             {masterclassDays.map(day => <option value={day.id}>Day {day.number} / {day.stage} — {day.question}</option>)}
           </select>
         </div>
         <div class="form-wide" data-course-module-field>
           <label for="inquiry-module">Course module <span>(optional)</span></label>
           <select class="inquiry-field" id="inquiry-module" name="courseModule" data-course-module-value>
-            <option value="">The complete learning case / Not sure yet</option>
+            <option value="">The whole course / Not sure yet</option>
             {courseModuleNames.map((name, index) => <option value={String(index + 1).padStart(2, '0')}>Module {String(index + 1).padStart(2, '0')} — {name}</option>)}
           </select>
         </div>

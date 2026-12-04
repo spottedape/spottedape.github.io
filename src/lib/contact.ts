@@ -6,16 +6,16 @@ export const enquiryInterests = [
   },
   {
     id: 'behavioural-design',
-    value: 'Behavioural Design & Research',
-    label: 'Behavioural Design & Research',
+    value: 'Behavioural Design',
+    label: 'Behavioural Design',
   },
   { id: 'human-ai', value: 'Human–AI Decision Design', label: 'Human–AI Decision Design' },
-  { id: 'workshop', value: 'Strategic Decision Workshop', label: 'Custom decision workshop' },
-  { id: 'masterclass', value: 'Executive Masterclass', label: 'Five-day executive masterclass' },
-  { id: 'course', value: 'Strategy Course (DLA)', label: 'Solar learning case / Team session' },
+  { id: 'workshop', value: 'Custom decision workshop', label: 'Custom decision workshop' },
+  { id: 'masterclass', value: 'Five-day executive masterclass', label: 'Five-day executive masterclass' },
+  { id: 'course', value: 'Solar course / Team session', label: 'Solar course / Team session' },
   {
     id: 'advisory',
-    value: 'Executive Advisory Conversation',
+    value: 'Executive advisory conversation',
     label: 'Executive advisory conversation',
   },
 ] as const;

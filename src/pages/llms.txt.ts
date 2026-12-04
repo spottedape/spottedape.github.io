@@ -28,7 +28,7 @@ Helping teams find formation. Useful, never indispensable.
 - [Workshops & learning](${siteURL}/learning/)
 - [Custom decision workshops](${siteURL}/workshops)
 - [Executive masterclass](${siteURL}/workshops/strategic-design-leadership/)
-- [Self-paced solar learning case](${siteURL}/courses)
+- [Self-paced Solar course](${siteURL}/courses)
 - [Contact](${siteURL}/contact/)
 - [Work and research](${siteURL}/work/)
 - [Tools & essays](${siteURL}/thinking/)

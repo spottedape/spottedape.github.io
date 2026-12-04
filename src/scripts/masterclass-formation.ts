@@ -23,7 +23,7 @@ document.querySelectorAll<HTMLElement>('[data-masterclass]').forEach((root) => {
       card.classList.toggle('is-preview', id === preview);
       card.setAttribute('aria-expanded', String(active));
       const cue = card.querySelector('[data-card-state]');
-      if (cue) cue.textContent = active ? 'Session open' : 'Explore day';
+      if (cue) cue.textContent = active ? 'Day open' : 'Explore day';
     });
     sessions.forEach((session) => {
       const active = session.dataset.masterclassSession === selected;
@@ -75,7 +75,7 @@ document.querySelectorAll<HTMLElement>('[data-masterclass]').forEach((root) => {
     if (updateHistory) writeHash('#session-' + id);
     const stage = card.querySelector('.card-stage')?.textContent;
     status!.textContent =
-      stage + ' session open. All five days remain available in the programme progression.';
+      stage + ' day open. All five days remain available in the masterclass.';
     render();
     session.scrollIntoView({ block: 'start', behavior: movement });
     const focusQuestion = () => {

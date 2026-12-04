@@ -9,7 +9,7 @@ import { publicResources } from '../data/practice';
 const cases = await getCollection('cases');
 const creative = cases.flatMap(({ data }) => (data.format === 'five-part' && data.slug === 'creative-x-ai-workshop' ? [data] : []))[0];
 ---
-<BaseLayout title="Work & Research | The Spotted Ape" description="An applied learning case on solar investment, participatory research on cookstove adoption and a Creative x AI workshop. Each labelled by the kind of evidence it is.">
+<BaseLayout title="Work & Research | The Spotted Ape" description="A teaching scenario on solar investment, participatory research on cookstove adoption and a Creative x AI workshop. Each labelled by the kind of evidence it is.">
   <PageIntro description="What did we assume? What do people actually do? The evidence, and its limits.">
     <Fragment slot="heading">The work.<br />The evidence.</Fragment>
   </PageIntro>
@@ -38,7 +38,7 @@ const creative = cases.flatMap(({ data }) => (data.format === 'five-part' && dat
           <div class="record-row"><dt>Materials</dt><dd>A five-tab workbook, a case brief, a quick reference and a formula help card. Excel or Google Sheets, 65 to 80 minutes.</dd></div>
         </dl>
         <p class="source-note">This describes what learners do. It makes no claim about learning outcomes.</p>
-        <div class="actions"><a class="text-link" href={publicResources.course} target="_blank" rel="noreferrer">Open the learning case <Arrow /></a><a class="text-link" href="/courses">About the course <Arrow /></a></div>
+        <div class="actions"><a class="text-link" href={publicResources.course} target="_blank" rel="noreferrer">Open the Solar course <Arrow /></a><a class="text-link" href="/courses">About the course <Arrow /></a></div>
       </div>
     </div>
   </section>

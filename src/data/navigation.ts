@@ -39,7 +39,7 @@ export function breadcrumbsFor(path: string): Breadcrumb[] {
     '/contact': [home, { label: 'Let’s talk' }],
     '/workshops': [home, learning, { label: 'Custom decision workshops' }],
     '/workshops/strategic-design-leadership': [home, learning, { label: 'Executive masterclass' }],
-    '/courses': [home, learning, { label: 'Solar learning case' }],
+    '/courses': [home, learning, { label: 'Solar course' }],
     '/about': [home, { label: 'About' }],
     '/thinking': [home, { label: thinking.label }],
     '/thinking/strategic-decision-maps/strategy-illusion': [

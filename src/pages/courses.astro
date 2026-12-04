@@ -157,9 +157,9 @@ const outcomesList = [
 <BaseLayout title={pageTitle} description={pageDescription}>
 <PageIntro scale="long" description="Three solar proposals. One decision to defend." id="premise">
 <Fragment slot="heading">Should we invest<br />in solar?</Fragment>
-<div class="actions"><a class="button" href={publicResources.course} target="_blank" rel="noreferrer">Open the learning case <Arrow /></a><a class="text-link" href={contactHref({ interest: 'course', source: '/courses' })}>Discuss a team session <Arrow /></a></div>
-<p class="source-note">The fictional Cape Manufacturing case. Opens the learning case in a new tab.</p>
-<div class="intro-record"><DecisionRecord label="The learning case" fields={courseSpecs.map(spec => ({ label: spec.label, value: `${spec.value}. ${spec.detail}`.replace('?.', '?') }))} /></div>
+<div class="actions"><a class="button" href={publicResources.course} target="_blank" rel="noreferrer">Open the course <Arrow /></a><a class="text-link" href={contactHref({ interest: 'course', source: '/courses' })}>Discuss a team session <Arrow /></a></div>
+<p class="source-note">The fictional Cape Manufacturing case. Opens the course in a new tab.</p>
+<div class="intro-record"><DecisionRecord label="The course" fields={courseSpecs.map(spec => ({ label: spec.label, value: `${spec.value}. ${spec.detail}`.replace('?.', '?') }))} /></div>
 </PageIntro>
 <section class="section-y section-rule">
 <div class="wrap">
@@ -203,7 +203,7 @@ const outcomesList = [
 </div>
 <h3>Should We Invest in Solar?</h3>
 <p>A one-minute introduction to the investment decision.</p>
-<a class="text-link" href="https://thespottedape.com/Courses/solar-investment/learn/" target="_blank" rel="noreferrer">Open the learning case <Arrow />
+<a class="text-link" href="https://thespottedape.com/Courses/solar-investment/learn/" target="_blank" rel="noreferrer">Open the course <Arrow />
 </a>
 <p class="source-note">
 <a href="https://marcelmare.com/dla-course-2/" target="_blank" rel="noreferrer">Alternative course host: <span class="nowrap">marcelmare.com <Arrow /></span></a>
@@ -214,7 +214,7 @@ const outcomesList = [
 </div>
 </section>
 
-<BookingSection defaultEngagement="Strategy Course (DLA)" heading="Discuss a team session." />
+<BookingSection defaultInterest="course" heading="Discuss a team session." />
 </BaseLayout>
 <style>
 
