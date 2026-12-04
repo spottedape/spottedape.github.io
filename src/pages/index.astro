@@ -19,7 +19,7 @@ import { services } from '../data/practice';
 <div class="wrap">
 <h1>
 <span>More <span class="hero-break">possibilities.</span></span>
-<span>Harder choices.</span>
+<span>Harder <span class="hero-break">choices.</span></span>
 </h1>
 <div class="hero-body">
 <p class="hero-explanation">We help leaders make consequential choices when familiar assumptions no longer hold.</p>
@@ -134,17 +134,24 @@ import { services } from '../data/practice';
     font-size: 34px;
     max-width: 24ch;
   }
+  /* Tablet: the closing question stays a step below the opening headline. */
   .invitation-title {
-    font-size: clamp(80px, 15vw, 150px);
+    font-size: 11vw;
   }
 }
 @media (max-width: 767px) {
   .home-intro {
     padding-block: 48px 64px;
   }
+  /* Four lines on phones, so the opening headline can be the largest type on the page:
+     "possibilities." is the widest line and still fits at 16.5vw. */
   .home-intro h1 {
-    font-size: 13.2vw;
+    font-size: 16.5vw;
     line-height: var(--leading-display);
+  }
+  /* Section headlines sit two steps below it, the closing question one step. */
+  :global(main .section-title) {
+    font-size: min(12.5vw, var(--compact-lg));
   }
   .hero-break {
     display: block;
@@ -156,7 +163,7 @@ import { services } from '../data/practice';
     font-size: var(--body-large);
   }
   .invitation-title {
-    font-size: clamp(64px, 18vw, 100px);
+    font-size: min(14.5vw, var(--compact-xl));
   }
   .invitation-bottom {
     flex-direction: column;

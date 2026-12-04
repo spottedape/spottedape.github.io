@@ -18,16 +18,18 @@ const isContact = Astro.url.pathname.replace(/\/$/, '') === '/contact';
       </ul>
       <a class="button button--talk header-talk" href="/contact/" aria-current={isContact ? 'page' : undefined}>Let’s talk</a>
     </nav>
-    <button class="menu-trigger" type="button" data-menu-open aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false" hidden>
-      <span>Menu</span>
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true" focusable="false"><path d="M2 6h16M2 14h16" /></svg>
-    </button>
-    <noscript>
-      <details class="noscript-menu"><summary>Menu</summary><nav aria-label="Mobile navigation">
-        {links.map(link => <a href={link.href} aria-current={link.exact ? 'page' : undefined}>{link.label}</a>)}
-        <a href="/contact/">Let’s talk</a>
-      </nav></details>
-    </noscript>
+    <div class="compact-actions">
+      <a class="button button--talk header-talk" href="/contact/" aria-current={isContact ? 'page' : undefined}>Let’s talk</a>
+      <button class="menu-trigger" type="button" data-menu-open aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false" aria-label="Menu" hidden>
+        <span class="menu-label" aria-hidden="true">Menu</span>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true" focusable="false"><path d="M2 6h16M2 14h16" /></svg>
+      </button>
+      <noscript>
+        <details class="noscript-menu"><summary>Menu</summary><nav aria-label="Mobile navigation">
+          {links.map(link => <a href={link.href} aria-current={link.exact ? 'page' : undefined}>{link.label}</a>)}
+        </nav></details>
+      </noscript>
+    </div>
   </div>
   <dialog class="nav-dialog" id="site-menu" aria-labelledby="site-menu-title">
     <div class="wrap dialog-top">
@@ -184,19 +186,31 @@ if (dialog && trigger) {
     font-size: var(--text-small);
   }
 
-  /* Phone and tablet: one menu button. */
+  /* Phone and tablet: Let’s talk stays the one primary action, beside an outlined menu button. */
+  .compact-actions {
+    display: none;
+    align-items: center;
+    gap: 8px;
+  }
   .menu-trigger {
     display: none;
     align-items: center;
+    justify-content: center;
     gap: 12px;
     min-height: var(--control-height-compact);
     padding: 10px 20px;
     border: 1px solid var(--ink);
     border-radius: var(--radius-pill);
-    background: var(--ink);
-    color: var(--paper);
+    background: transparent;
+    color: var(--ink);
     font-size: var(--text-ui);
     font-weight: var(--weight-display);
+    transition: background-color 0.3s var(--ease);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .menu-trigger:hover {
+      background: var(--surface);
+    }
   }
   .menu-trigger svg,
   .menu-close svg {
@@ -336,6 +350,9 @@ if (dialog && trigger) {
     .desktop-nav {
       display: none;
     }
+    .compact-actions {
+      display: flex;
+    }
     .menu-trigger:not([hidden]) {
       display: inline-flex;
     }
@@ -373,7 +390,18 @@ if (dialog && trigger) {
   }
   @media (max-width: 767px) {
     .header-row {
-      gap: 16px;
+      gap: 12px;
+    }
+    /* Phones: the menu button keeps its name for screen readers and shows the icon alone. */
+    .menu-trigger {
+      width: var(--control-height-compact);
+      padding: 0;
+    }
+    .menu-label {
+      display: none;
+    }
+    .compact-actions .header-talk {
+      padding-inline: 16px;
     }
     .dialog-bottom {
       flex-direction: column;
@@ -383,11 +411,16 @@ if (dialog && trigger) {
       text-align: left;
     }
   }
+  /* The narrowest phones show the ape alone; its link keeps the name. */
+  @media (max-width: 374px) {
+    .site-header .header-row > .brand .brand-word {
+      display: none;
+    }
+  }
   @media (max-width: 375px) {
     .header-row {
       gap: 12px;
     }
-    .menu-trigger,
     .menu-close {
       padding-inline: 14px;
       gap: 8px;

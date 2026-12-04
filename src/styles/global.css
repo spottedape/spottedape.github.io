@@ -946,8 +946,8 @@ button:focus-visible .roll-char {
   /* Cancel the tracking after the final letter so the lockup's right edge is true. */
   margin-right: -0.06em;
 }
-/* The narrowest phones keep room for the Menu pill. */
-@media (max-width: 374px) {
+/* Narrow phones keep room for Let’s talk and the menu button. */
+@media (max-width: 389px) {
   .brand {
     font-size: var(--text-small);
   }

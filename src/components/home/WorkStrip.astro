@@ -153,11 +153,15 @@ const items = [
   .mini-matrix .mm-bl { top: 55.4cqi; left: 5.2cqi; max-width: 42cqi; color: var(--signal); }
   .mini-matrix .mm-br { top: 55.4cqi; left: 53.8cqi; max-width: 46cqi; color: var(--ink); }
 
+  /* The subtitle stays below the hero statement's size. */
+  @media (max-width: 1023px) {
+    .strip-sub { font-size: var(--compact-xs); }
+  }
   @media (max-width: 767px) {
     .strip-head { flex-direction: column; align-items: start; gap: 24px; }
     .strip-controls { display: none !important; }
     .strip-track { grid-auto-columns: 80%; margin-top: 40px; }
-    .strip-sub { margin-top: 12px; font-size: var(--compact-xs); }
+    .strip-sub { margin-top: 12px; font-size: var(--body-large); }
     .strip-tools { flex-direction: column; align-items: start; }
     .strip-media { padding: 24px; }
     .media-type { font-size: var(--compact-xs); }

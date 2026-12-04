@@ -54,12 +54,15 @@
       text-align: center; font-size: 14px; letter-spacing: 0.01em; color: var(--bgate-muted);
       pointer-events: none; transition: opacity 0.4s ease, color 0.4s ease; }
     .bgate-hint.is-holding { color: var(--bgate-beacon); }
-    .bgate-actions { position: absolute; top: calc(16px + env(safe-area-inset-top, 0px));
+    .bgate-actions { position: absolute; top: calc(12px + env(safe-area-inset-top, 0px));
       right: max(20px, env(safe-area-inset-right, 0px)); display: flex; gap: 8px;
       transition: opacity 0.4s ease; }
     .bgate-btn { font: inherit; font-size: 13px; color: var(--bgate-muted); background: transparent;
-      border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 999px; padding: 8px 15px; cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 999px; cursor: pointer;
+      display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px;
       transition: color 0.2s ease, border-color 0.2s ease; }
+    /* Narrow phones: the logo alone, so the name never runs under the buttons. */
+    @media (max-width: 420px) { .bgate-brand span { display: none; } }
     .bgate-btn:hover, .bgate-btn:focus-visible { color: var(--bgate-ink); border-color: var(--bgate-ink); outline: none; }
     .bgate-btn[aria-pressed="true"] { color: var(--bgate-ink); }
     .bgate.is-leaving .bgate-brand, .bgate.is-leaving .bgate-hint, .bgate.is-leaving .bgate-actions { opacity: 0; }
