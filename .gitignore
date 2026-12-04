@@ -26,3 +26,7 @@ pnpm-debug.log*
 # large source documents parked locally (originals live in ../the-spotted-ape-sources/)
 planning/orphaned-files/*.pdf
 planning/marcel-research/
+
+# Impeccable local runtime state (machine paths, session ids, consent)
+.impeccable/hook.cache.json
+.impeccable/config.local.json

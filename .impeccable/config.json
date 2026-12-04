@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "sfmono-regular",
+        "createdAt": "2026-12-04T06:54:16.088Z",
+        "reason": "Claude triage: system monospace fallback in the inherited preflight reset for code/kbd/samp/pre (global.css base layer), not a brand typeface; predates this session"
+      }
+    ]
+  }
+}
