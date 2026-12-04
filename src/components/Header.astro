@@ -197,8 +197,9 @@ if (dialog && trigger) {
     align-items: center;
     justify-content: center;
     gap: 12px;
-    min-height: var(--control-height-compact);
-    padding: 10px 20px;
+    /* Exactly Let’s talk’s height, so the two pills sit level. */
+    height: var(--control-height-compact);
+    padding: 0 20px;
     border: 1px solid var(--ink);
     border-radius: var(--radius-pill);
     background: transparent;
