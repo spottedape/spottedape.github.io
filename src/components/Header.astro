@@ -204,7 +204,7 @@ if (dialog && trigger) {
     border-radius: var(--radius-pill);
     background: transparent;
     color: var(--ink);
-    font-size: var(--text-ui);
+    font-size: var(--text-small);
     font-weight: var(--weight-display);
     transition: background-color 0.3s var(--ease);
   }
@@ -247,13 +247,14 @@ if (dialog && trigger) {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    min-height: var(--control-height-compact);
-    padding: 10px 20px;
+    /* Sized like the Menu pill it replaces, so opening the menu doesn't shift the button. */
+    height: var(--control-height-compact);
+    padding: 0 20px;
     border: 1px solid var(--ink);
     border-radius: var(--radius-pill);
     background: transparent;
     color: var(--ink);
-    font-size: var(--text-ui);
+    font-size: var(--text-small);
     font-weight: var(--weight-display);
   }
   .dialog-content {
@@ -414,7 +415,8 @@ if (dialog && trigger) {
   }
   /* The narrowest phones show the ape alone; its link keeps the name. */
   @media (max-width: 374px) {
-    .site-header .header-row > .brand .brand-word {
+    .site-header .header-row > .brand .brand-word,
+    .dialog-top .brand .brand-word {
       display: none;
     }
   }
