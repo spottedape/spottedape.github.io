@@ -30,3 +30,6 @@ planning/marcel-research/
 # Impeccable local runtime state (machine paths, session ids, consent)
 .impeccable/hook.cache.json
 .impeccable/config.local.json
+
+# Strategy and research source material (private, never published)
+the-spotted-ape-sources/

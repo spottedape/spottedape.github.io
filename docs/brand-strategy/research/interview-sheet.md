@@ -6,7 +6,7 @@
 
 Five people to start, then keep going as the business develops.
 
-- **Profile:** the owner-manager or managing director of an established South African business with roughly 20–250 employees.
+- **Profile:** the owner-manager or managing director of an established business with roughly 20–250 employees.
 - **Situation:** familiar ways of deciding no longer work. Examples: new competitors, AI disruption, conflicting growth options, or a team that agrees but changes little.
 - **Best fit:** a consequential decision is due within the next 90 days.
 - **Count only buyers.** A COO or head of strategy who feels the problem but can't commission help is worth a conversation, but it's an extra one: it doesn't count towards the five.

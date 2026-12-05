@@ -8,7 +8,7 @@ Send these personally, from Marcel's own address or phone, never as a mailing. A
 
 Warm contacts before cold: people who already know Marcel, or who are one introduction away. A warm "yes" this week beats a perfect profile next month.
 
-Check each person against the profile: owner-manager or MD, a South African business of roughly 20–250 people, and a consequential decision in the last year or the next 90 days.
+Check each person against the profile: owner-manager or MD, a business of roughly 20–250 people, and a consequential decision in the last year or the next 90 days.
 
 ## Email (warm contact)
 

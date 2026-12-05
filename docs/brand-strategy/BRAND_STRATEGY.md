@@ -1,10 +1,10 @@
 # Brand strategy — The Spotted Ape
 
-**Status:** Version 2.4, Sprint pilot terms recorded · **Date:** 8 November 2026 (v2.2: 6 November) · **Owner:** Marcel Maré
+**Status:** Version 2.5, pilot date and boundary reset · **Date:** 5 December 2026 (v2.4: 8 November; v2.2: 6 November) · **Owner:** Marcel Maré
 
 This document sets out the brand strategy for The Spotted Ape (Pty) Ltd. It builds on the positioning in [AGENTS.md](../../AGENTS.md) and the visual direction in [CLAUDE.md](../../CLAUDE.md#design-direction-the-decision-record). It does not replace either: they remain the authority for positioning, design system and site rules.
 
-Version 2.4 (8 November 2026) adds the Sprint's pilot terms and fit boundary (Section 12.3). Version 2.3 adds the commercial architecture (Section 12.3): the first buyer, the entry offer and the job of each brand element. Version 2.2 records the owner's decisions on the seven open questions from version 1 (Section 12). The main change: **the decision record is now a signature method, not the central brand idea.** The brand idea is *helping teams find formation*, taken from the story behind the name, and the yellow Spotted Ape logo is the key brand asset.
+Version 2.5 (5 December 2026) resets the paid-pilot date to 28 February 2027 and starts the pilot's outreach in the Western Cape, with clients elsewhere, including outside South Africa, in scope (Section 12.3), following the strategy cascade in [strategy/cascade-v6.md](strategy/cascade-v6.md). Version 2.4 (8 November 2026) adds the Sprint's pilot terms and fit boundary (Section 12.3). Version 2.3 adds the commercial architecture (Section 12.3): the first buyer, the entry offer and the job of each brand element. Version 2.2 records the owner's decisions on the seven open questions from version 1 (Section 12). The main change: **the decision record is now a signature method, not the central brand idea.** The brand idea is *helping teams find formation*, taken from the story behind the name, and the yellow Spotted Ape logo is the key brand asset.
 
 **Evidence key.** Every claim carries one of these tags:
 
@@ -599,7 +599,7 @@ Recorded from the owner's memo *From brand strategy to a business people will bu
 
 **The business.** A specialist practice that helps leadership teams make difficult choices and equips them to act without continued dependence on the consultant. Research, workshops, courses, behavioural methods and AI expertise are capabilities and delivery mechanisms, not separate businesses. [Decided]
 
-**First buyer.** The owner-manager or managing director of an established South African business with roughly 20–250 employees, where familiar ways of deciding no longer work (new competitors, AI disruption, conflicting growth options, or a team that agrees but changes little). *Trigger:* a consequential decision due within 90 days. They control both the problem and the budget. Heads of strategy in larger institutions remain influencers and secondary buyers, chiefly through executive learning and Raykis. [Decided as a hypothesis, to test]
+**First buyer.** The owner-manager or managing director of an established business with roughly 20–250 employees, where familiar ways of deciding no longer work (new competitors, AI disruption, conflicting growth options, or a team that agrees but changes little). *Trigger:* a consequential decision due within 90 days. They control both the problem and the budget. Outreach for the pilot starts in the Western Cape; clients elsewhere, including outside South Africa, are in scope where the leadership team can meet in one room and travel is agreed [Decided, 5 December 2026]. Heads of strategy in larger institutions remain influencers and secondary buyers, chiefly through executive learning and Raykis. [Decided as a hypothesis, to test]
 
 **Entry offer.** The *Strategic Choices Sprint* (pilot): a 60-minute sponsor conversation, up to six stakeholder interviews, review of up to five documents, one facilitated decision workshop, a concise decision record and agreed follow-through, and one follow-up review. Scope confirmed by the owner on 8 November 2026; the workshop is one day. [Decided]
 
@@ -657,7 +657,7 @@ Basis: a fictional rehearsal of five interviews in `../the-spotted-ape-sources/b
 | Qualified buyer conversations | 5 in the first week |
 | Concrete buying problems identified | At least 3 |
 | Serious engagement discussions | 2–3 within 14 days |
-| Paid pilot | 1 within 30–60 days |
+| Paid pilot | 1 by 28 February 2027 (reset 5 December 2026 from "within 30–60 days": no buyer conversations by then, and most businesses close from mid-December to early January) |
 | Case accounts cleared for publication | 2 |
 | Website comprehension | Most five-second test participants identify the practice and its buyer |
 
