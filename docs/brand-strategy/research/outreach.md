@@ -1,35 +1,51 @@
 # Booking the conversations: invitations
 
-**Status:** draft for days 3–7 · **Date:** 8 November 2026 · **Goes with:** [interview-sheet.md](interview-sheet.md)
+**Status:** for the January conversations · **Date:** 5 December 2026 (first drafts: 8 November) · **Goes with:** [interview-sheet.md](interview-sheet.md), [strategy cascade](../strategy/cascade-v6.md) tests 1 and 3
 
 Send these personally, from Marcel's own address or phone, never as a mailing. Ask for 30 minutes, offer two times, and don't attach anything. These are research calls, not sales calls. Worked, fictional examples for five kinds of contact are in `../the-spotted-ape-sources/buyer-example/hypothetical-outreach.md`.
+
+## Timing
+
+Send the invitations by **Friday 11 December 2026**, before businesses close for the holidays. Hold the conversations between **12 and 23 January 2027**. Send the nudge (4) once, around 5 January, to anyone who hasn't replied.
 
 ## Who to ask first
 
 Warm contacts before cold: people who already know Marcel, or who are one introduction away. A warm "yes" this week beats a perfect profile next month.
 
-Check each person against the profile: owner-manager or MD, a business of roughly 20–250 people, and a consequential decision in the last year or the next 90 days.
+Check each person against the profile: owner-manager or MD, a business of roughly 20–250 people, and a consequential decision in the last year or the next 90 days. Outreach starts in the Western Cape; contacts elsewhere, including abroad, are in scope. For contacts abroad, write "[time], your time" and offer video only. If someone introduced you, open message 1 with "[introducer] suggested I get in touch."
 
-## Email (warm contact)
+## 1. Email (warm contact)
 
-> **Subject:** 30 minutes on how you make the big calls?
+> **Subject:** 30 minutes in January on the big calls?
 >
 > Hi [name],
 >
-> I'm talking to a handful of owners and MDs about how they make the decisions that really matter to the business: what makes them hard, and what helps. I'm not selling anything on this call. I'm trying to understand the problem properly before I build anything around it.
+> A small request for the new year, sent before everyone disappears for the holidays.
 >
-> Would you have 30 minutes on [day, time] or [day, time]? A phone or video call is fine.
+> I'm talking to a handful of owners and MDs about how they make the decisions that really matter to their business: the second site, the senior hire who'd change how things run, the system everyone says you need. What made the last one hard, and what helped.
 >
-> Thanks,
+> It's research, not a sales call. The only thing I'll leave with is notes.
+>
+> Would you have 30 minutes on [Tuesday 12 January at 10:00] or [Thursday 14 January at 14:00]? Phone or video, whichever suits you.
+>
+> Enjoy the break,
 > Marcel
 
-## Message (WhatsApp or LinkedIn)
+## 2. Message (WhatsApp or LinkedIn)
 
-> Hi [name], I'm speaking to a few owners and MDs about how they make the big calls in their business. It's research, not a pitch. Could I have 30 minutes of your time next week? [day] or [day] works for me.
+> Hi [name], a request for January rather than December: I'm speaking to a few owners and MDs about how they make the big calls in their business. It's research, not a pitch. Could I have 30 minutes on [Tue 12 Jan] or [Thu 14 Jan]?
 
-## Asking for an introduction
+## 3. Asking for an introduction
 
-> Hi [name], I'm trying to speak to a few owners or MDs of businesses with roughly 20 to 250 people who've had a hard decision to make recently. It's a 30-minute research conversation, not a pitch. Is there someone you'd be comfortable introducing me to? Please ask them first before passing on their details.
+> Hi [name], could I ask a favour? In January I'm speaking to a few owners or MDs of businesses with roughly 20 to 250 people who've had a hard decision to make recently, or have one coming. It's a 30-minute research conversation, not a pitch. Is there someone you'd be comfortable introducing me to? Please check with them before passing on their details.
+
+## 4. Nudge in early January (once only)
+
+> Hi [name], happy new year. Before the break I asked about a 30-minute conversation on how you make the big calls in the business. If January works, I have [Wednesday 13 January at 09:00] or [Monday 18 January at 15:00]. If not, no reply needed.
+
+## 5. Confirmation, once they say yes
+
+> Thanks, [name]. Booked for [day, time] by [phone / video link]. There's nothing to prepare. If a decision from the past year springs to mind, that's the one I'd most like to hear about.
 
 ## After the call
 
