@@ -1,6 +1,10 @@
 ---
 import Arrow from './Arrow.astro';
 import { contactHref } from '../lib/contact';
+import { publicResources } from '../data/practice';
+
+// Each module opens its section of the new course's outline.
+const courseModuleUrl = (id: string) => new URL(`course/#module-${id}`, publicResources.course).href;
 const proposals = [
   {
     id: 'Proposal A',
@@ -60,7 +64,7 @@ const modules = [
       'Overcoming anchoring bias on headline system size or lowest purchase price by surfacing prior intuition before touching the spreadsheet.',
     deliverable:
       'Recorded pre-model metric prediction + concept-check explanation of why neither gross generation nor self-consumption alone identifies the best investment.',
-    liveUrl: 'https://marcelmare.com/dla-course-2/understand.html',
+    liveUrl: courseModuleUrl('M01'),
   },
   {
     number: '02',
@@ -81,7 +85,7 @@ const modules = [
       'Replacing fragile copy-pasted numbers with auditable, single-source-of-truth links that another analyst or auditor can verify in seconds.',
     deliverable:
       'Verified useful-generation calculation in Your Model!B4:D4 linked directly to Case Data inputs and copied cleanly across proposals.',
-    liveUrl: 'https://marcelmare.com/dla-course-2/spreadsheet-essentials.html',
+    liveUrl: courseModuleUrl('M02'),
   },
   {
     number: '03',
@@ -102,7 +106,7 @@ const modules = [
       'Treating spreadsheet errors as structural diagnostic problems and pairing quantitative tables with purposeful visual communication.',
     deliverable:
       'Completed Your Model!B4:D7 comparison table, corrected reference-error diagnosis, 1 management chart, and a 1-sentence visual-design rationale.',
-    liveUrl: 'https://marcelmare.com/dla-course-2/build.html',
+    liveUrl: courseModuleUrl('M03'),
   },
   {
     number: '04',
@@ -123,7 +127,7 @@ const modules = [
       'Interrogating the operational assumption behind the number rather than treating a 20-year DCF output as certainty.',
     deliverable:
       'Completed Test Assumptions!A7:E14 sensitivity table, exact ~73.96% crossover identification, and half-hourly load-profile verification requirement.',
-    liveUrl: 'https://marcelmare.com/dla-course-2/test.html',
+    liveUrl: courseModuleUrl('M04'),
   },
   {
     number: '05',
@@ -144,7 +148,7 @@ const modules = [
       'Accepting accountability for a qualified managerial judgement where no single metric offers a risk-free answer.',
     deliverable:
       '≤100-word Executive Recommendation in Recommendation!A7 + Professional Scepticism Evidence Request in Recommendation!A22.',
-    liveUrl: 'https://marcelmare.com/dla-course-2/decide.html',
+    liveUrl: courseModuleUrl('M05'),
   },
   {
     number: '06',
@@ -165,7 +169,7 @@ const modules = [
       'Moving permanently from spreadsheet operator to analytical adviser who knows how evidence reshapes initial intuition.',
     deliverable:
       'Completed reflective transfer synthesis + full model self-audit against the Completed Reference Workbook V8.',
-    liveUrl: 'https://marcelmare.com/dla-course-2/reflect.html',
+    liveUrl: courseModuleUrl('M06'),
   },
 ];
 
@@ -176,7 +180,7 @@ const initialModule = modules[0];
 <h2 class="section-title" id="syllabus-title" data-reveal>One case.<br />One decision.</h2>
 <div class="syllabus-intro">
 <p class="lead">Take the seat of a commercial analyst advising the Financial Director. Compare three rooftop solar proposals costing R650,000 to R990,000.</p>
-<p class="meta">65–80 minutes<br />Six modules<br />A working spreadsheet model</p>
+<p class="meta">About five hours<br />20 short lessons<br />A working spreadsheet model</p>
 </div>
 <div class="course-table" role="region" tabindex="0" aria-label="Comparison of the three solar proposals. Scroll horizontally on small screens.">
 <table>

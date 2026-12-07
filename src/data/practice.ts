@@ -65,8 +65,9 @@ export const services = [
 ] as const;
 
 export const publicResources = {
-  course: 'https://thespottedape.com/Courses/solar-investment/learn/',
-  alternativeCourse: 'https://marcelmare.com/dla-course-2/',
+  course: 'https://marcelmareweb.github.io/',
+  // The earlier, shorter Quarto version, still served from public/Courses/.
+  earlierCourse: '/Courses/solar-investment/learn/',
   research: 'https://thespottedape.com/research/index.html',
   essay: 'https://thespottedape.com/posts/substack/2026-02-14-the-laboratory-fallacy.html',
   biography: 'https://marcelmare.com',
